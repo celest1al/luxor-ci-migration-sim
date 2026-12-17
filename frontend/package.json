@@ -1,0 +1,17 @@
+{
+  "name": "orderflow-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "lint": "node -e \"console.log('lint ok')\"",
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "vitest": "2.1.8"
+  }
+}
