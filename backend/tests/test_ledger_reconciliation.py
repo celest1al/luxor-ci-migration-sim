@@ -17,4 +17,4 @@ def test_idempotent_summary_order():
     ledger = Ledger()
     ledger.post("a", "b", Decimal("10.00"))
     ledger.post("b", "c", Decimal("4.00"))
-    assert ledger.trial_balance() == {"a": Decimal("10.00"), "b": Decimal("6.00"), "c": Decimal("-4.00")}
+    assert ledger.trial_balance() == {"a": Decimal("10.00"), "b": Decimal("-6.00"), "c": Decimal("-4.00")}
